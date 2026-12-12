@@ -1,14 +1,9 @@
 {
-  "versionCode": 71,
-  "versionName": "1.7.1",
-  "Msg": "New update is available, to continue in our app please update it.
-
-What's new:
-- Performance Improvements.
-- Bug Fixes.
-- New Features introduced.
-- Others minor changes.
-
-Thanks for using",
-  "downloadLink": "https://t.me/+i68iGw5Y1j44ZDk1"
-  }
+    "Title": "Update Available⚡",
+    "versionCode": "10",
+    "versionName": "1.0",
+    "updateSize": "100 MB",
+    "releaseDate": "Jan 5, 2027",
+    "Msg": "🎉 What's New:\n• Improved user interface\n• Added new features\n• Bug fixes and performance improvements\n• Enhanced security",
+    "downloadLink": "https://t.me/addlist/tUsjI6Rca-AyYTI1"
+}
